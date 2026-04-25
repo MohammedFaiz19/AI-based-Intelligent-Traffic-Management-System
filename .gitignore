@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Virtual environments
+envs/
+venv/
+.conda/
+
+# Uploads — videos are too large for GitHub
+uploads/*.mp4
+uploads/*.avi
+uploads/*.mov
+
+# YOLOv8 model weights
+*.pt
+
+# Database
+*.db
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
